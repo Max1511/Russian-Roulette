@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: ef2857c85e6e29b4989e6dc346709bf3
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Calibri
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 356246466bd33f84d80ba3d4a0ec6664, type: 3}
+  - {fileID: 12800000, guid: 0cd8b28e08874f946a1812f7485b4d75, type: 3}
+  - {fileID: 12800000, guid: 1f233cb3c4b43844a8c775cffc119c9b, type: 3}
+  - {fileID: 12800000, guid: 895b16717cc5997419cbdaa703023b19, type: 3}
+  - {fileID: 12800000, guid: b756445ac29278b4eb61aa67409e4109, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
